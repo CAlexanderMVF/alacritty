@@ -1,7 +1,8 @@
 # Alacritty Configuration Files
 
-These are my configuration files for the Alacritty terminal emulator. Kept for
-posterity.
+Contents of this repo contain my Alacritty terminal emulator configuration
+files. One of four terminal emulators currently being tested across different
+use cases.
 
 For more information, visit [Alacritty](https://alacritty.org/).
 
